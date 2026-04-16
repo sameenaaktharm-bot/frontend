@@ -1,0 +1,85 @@
+.login-page{
+    height: 100vh;
+    width: 100%;
+    background-color: #699c62;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.full-content{
+    height: 80vh;
+    width: 80%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.side{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.side .side-img img{
+    height: 500px;
+}
+
+.login-content{
+    width: 500px;
+    height: 60vh;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid #252325;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-content .title{
+    font-size: 30px;
+    font-weight: 500;
+    padding: 20px 0px;
+}
+
+.login-content .title-inputs{
+    font-size: 18px;
+    padding: 10px;
+}
+
+.login-content form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-content form input{
+    width: 250px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid rgb(172, 172, 172);
+    margin-bottom: 10px;
+}
+
+.login-content button{
+    width: 100px;
+    padding: 10px;
+    border-radius: 48px;
+    background-color: #252325;
+    color: white;
+    font-size: 18px;
+    border: none;
+}
+
+.full-content .toregister{
+    padding: 20px;
+}
+
+.toregister a{
+    color: rgb(57, 57, 148);
+    font-weight: 600;
+}

@@ -1,0 +1,29 @@
+.footer{
+    width: 100%;
+}
+
+.footer-firstpart{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+}
+
+.footer-firstpart a{
+    color: black;
+}
+
+.footer-secondpart{
+    height: 60px;
+    background-color: #699c62;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
+
+.footer-secondpart a{
+    color: rgb(49, 49, 158);
+}

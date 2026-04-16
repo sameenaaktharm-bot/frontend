@@ -1,0 +1,73 @@
+.register-form{
+    min-height: 100vh;
+    width: 100%;
+    background-color: #699c69;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+.register-content{
+    min-height: 100vh;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+}
+
+.register-content p{
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.register-content form{
+    display: flex;
+    flex-direction: column;
+}
+
+.user-group, .acc-group, .add-group, .profile-group{
+    display: flex;
+    flex-direction: column;
+}
+
+.form-table{
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.form-table td{
+    padding: 5px;
+}
+
+label{
+    width: 30%;
+    font-weight: 500;
+}
+
+table td input{
+    width: 95%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #999;
+    outline: none;
+}
+
+.same{
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    padding-bottom: 0;
+}
+
+.same2{
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    padding-top: 0;
+}
+
+.same2 td label{
+    width: 40%;
+    margin-right: 10px;
+}

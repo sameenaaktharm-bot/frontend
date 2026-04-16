@@ -1,0 +1,26 @@
+<div class="nav-bar"> 
+<nav class="nav-content">
+    <div class="logo">
+        <a href=""><img src="logo.svg" alt="logo"></a>
+    </div>
+    <ul class="nav-items">
+        <li class="nav-item"><a href="">Dogs</a></li>
+        <li class="nav-item"><a href="">Cats</a></li>
+        <li class="nav-item"><a href="">Birds</a></li>
+        <li class="nav-item"><a href="">Fish</a></li>
+        <li class="nav-item"><a href="">Reptiles</a></li>
+    </ul>
+    <div class="right-navbar">
+        <div class="search">
+            <input type="text" placeholder="Search...">
+            <span class="search-icon"><fa-icon [icon]="faSearch"></fa-icon></span>
+        </div>
+        <div class="cart">
+            <fa-icon [icon]="faCart" style="color: rgb(37, 35, 28);"></fa-icon>
+        </div>
+        <div class="login">
+            <button type="button" routerLink="/login">Login</button>
+        </div>
+    </div>
+</nav>
+</div>

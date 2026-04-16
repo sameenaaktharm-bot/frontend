@@ -1,0 +1,43 @@
+<div class="login-page">
+    <div class="full-content">
+    <div class="side">
+        <div class="side-img">
+            <img src="doglogin.png" alt="">
+        </div>
+    </div>
+    <div class="login-content">
+        <p class="title">Login</p>
+        <p class="title-inputs">Please enter your username and password</p>
+        <form action="" (ngSubmit)="onSubmit()">
+            <input 
+            type="text"
+            placeholder="Username"
+            name="username"
+            [(ngModel)]="username"
+            #nameValidation="ngModel"
+            required
+            minlength="4"
+            >
+            <div class="error" *ngIf="nameValidation.invalid && nameValidation.touched">
+                <small *ngIf="nameValidation.errors?.['required']">Username is required</small>
+                <small *ngIf="nameValidation.errors?.['minlength']">Minimum 4 letters needed</small>
+            </div>
+            <input 
+            type="text"
+            placeholder="Password"
+            name="password"
+            [(ngModel)]="password"
+            #passwordValidation="ngModel"
+            required
+            minlength="6"
+            >
+            <div class="error" *ngIf="passwordValidation.invalid && passwordValidation.touched">
+                <small *ngIf="passwordValidation.errors?.['required']">Username is required</small>
+                <small *ngIf="passwordValidation.errors?.['minlength']">Minimum 4 letters needed</small>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+        <p class="toregister">Need a username and password? <a routerLink="/register">Register Now!</a></p>
+    </div>
+    </div>
+</div>
